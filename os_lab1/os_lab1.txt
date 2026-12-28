@@ -1,0 +1,213 @@
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+jashwanth_5@Jeshuu:~$ mkdir ~/os-lab-1
+jashwanth_5@Jeshuu:~$ cd ~/os-lab-1
+jashwanth_5@Jeshuu:~/os-lab-1$ pwd
+/home/jashwanth_5/os-lab-1
+jashwanth_5@Jeshuu:~/os-lab-1$ mkdir LinuxLab
+jashwanth_5@Jeshuu:~/os-lab-1$ ls
+LinuxLab
+jashwanth_5@Jeshuu:~/os-lab-1$ rmdir LinuxLab
+jashwanth_5@Jeshuu:~/os-lab-1$ touch file1.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ ls
+file1.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ cp file1.txt file2.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ ls
+file1.txt  file2.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ mv file2.txt newfile.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ ls
+file1.txt  newfile.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ printf '%s\n' 'Ubuntu' 'Hello Linux' 'Bash' 'Linux commands' 'Terminal' 'Operating Systems' 'Lab practice' > file1.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ cat file1.txt
+Ubuntu
+Hello Linux
+Bash
+Linux commands
+Terminal
+Operating Systems
+Lab practice
+jashwanth_5@Jeshuu:~/os-lab-1$ more file1.txt
+Ubuntu
+Hello Linux
+Bash
+Linux commands
+Terminal
+Operating Systems
+Lab practice
+jashwanth_5@Jeshuu:~/os-lab-1$ head -n 5 file1.txt
+Ubuntu
+Hello Linux
+Bash
+Linux commands
+Terminal
+jashwanth_5@Jeshuu:~/os-lab-1$ tail -n 5 file1.txt
+Bash
+Linux commands
+Terminal
+Operating Systems
+Lab practice
+jashwanth_5@Jeshuu:~/os-lab-1$ date
+Mon Dec 28 18:03:16 IST 2026
+jashwanth_5@Jeshuu:~/os-lab-1$ cal
+Command 'cal' not found, did you mean:
+  command 'cat' from deb coreutils (8.32-4.1ubuntu1.2)
+  command 'col' from deb bsdextrautils (2.37.2-4ubuntu3.4)
+  command 'cxl' from deb ndctl (72.1-1)
+Try: sudo apt install <deb name>
+jashwanth_5@Jeshuu:~/os-lab-1$ sudo apt update && sudu apt install ncal
+[sudo] password for jashwanth_5:
+Hit:1 http://archive.ubuntu.com/ubuntu jammy InRelease
+Get:2 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Get:3 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+Get:4 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+Get:5 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [3856 kB]
+Get:6 http://security.ubuntu.com/ubuntu jammy-security/main Translation-en [537 kB]
+Get:7 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [14.1 MB]
+Get:8 http://security.ubuntu.com/ubuntu jammy-security/main amd64 c-n-f Metadata [14.7 kB]
+Get:9 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [6826 kB]
+Get:10 http://archive.ubuntu.com/ubuntu jammy/universe Translation-en [5652 kB]
+Get:11 http://security.ubuntu.com/ubuntu jammy-security/restricted Translation-en [1308 kB]
+Get:12 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 c-n-f Metadata [600 B]
+Get:13 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1100 kB]
+Get:14 http://archive.ubuntu.com/ubuntu jammy/universe amd64 c-n-f Metadata [286 kB]
+Get:15 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [217 kB]
+Get:16 http://archive.ubuntu.com/ubuntu jammy/multiverse Translation-en [112 kB]
+Get:17 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 c-n-f Metadata [8372 B]
+Get:18 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4136 kB]
+Get:19 http://security.ubuntu.com/ubuntu jammy-security/universe Translation-en [256 kB]
+Get:20 http://archive.ubuntu.com/ubuntu jammy-updates/main Translation-en [605 kB]
+Get:21 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 c-n-f Metadata [23.2 kB]
+Get:22 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 c-n-f Metadata [20.1 kB]
+Get:23 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [88.5 kB]
+Get:24 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [7116 kB]
+Get:25 http://security.ubuntu.com/ubuntu jammy-security/multiverse Translation-en [13.9 kB]
+Get:26 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 c-n-f Metadata [544 B]
+Get:27 http://archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en [1363 kB]
+Get:28 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 c-n-f Metadata [584 B]
+Get:29 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1330 kB]
+Get:30 http://archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en [342 kB]
+Get:31 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 c-n-f Metadata [30.8 kB]
+Get:32 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [86.3 kB]
+Get:33 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse Translation-en [16.4 kB]
+Get:34 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 c-n-f Metadata [756 B]
+Get:35 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [95.1 kB]
+Get:36 http://archive.ubuntu.com/ubuntu jammy-backports/main Translation-en [11.4 kB]
+Get:37 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 c-n-f Metadata [412 B]
+Get:38 http://archive.ubuntu.com/ubuntu jammy-backports/restricted amd64 c-n-f Metadata [116 B]
+Get:39 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [33.6 kB]
+Get:40 http://archive.ubuntu.com/ubuntu jammy-backports/universe Translation-en [16.9 kB]
+Get:41 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 c-n-f Metadata [676 B]
+Get:42 http://archive.ubuntu.com/ubuntu jammy-backports/multiverse amd64 c-n-f Metadata [116 B]
+Fetched 50.0 MB in 21s (2387 kB/s)
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+206 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Command 'sudu' not found, did you mean:
+  command 'tudu' from deb tudu (0.10.4-1)
+  command 'sudo' from deb sudo (1.9.9-1ubuntu2.6)
+  command 'sudo' from deb sudo-ldap (1.9.9-1ubuntu2.6)
+Try: sudo apt install <deb name>
+jashwanth_5@Jeshuu:~/os-lab-1$ date
+Mon Dec 28 18:06:21 IST 2026
+jashwanth_5@Jeshuu:~/os-lab-1$ cal
+Command 'cal' not found, but can be installed with:
+sudo apt install ncal
+jashwanth_5@Jeshuu:~/os-lab-1$ cal
+Command 'cal' not found, but can be installed with:
+sudo apt install ncal
+jashwanth_5@Jeshuu:~/os-lab-1$ sudo apt install ncal
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following NEW packages will be installed:
+  ncal
+0 upgraded, 1 newly installed, 0 to remove and 206 not upgraded.
+Need to get 20.2 kB of archives.
+After this operation, 69.6 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu jammy/universe amd64 ncal amd64 12.1.7+nmu3ubuntu2 [20.2 kB]
+Fetched 20.2 kB in 2s (9144 B/s)
+Selecting previously unselected package ncal.
+(Reading database ... 42622 files and directories currently installed.)
+Preparing to unpack .../ncal_12.1.7+nmu3ubuntu2_amd64.deb ...
+Unpacking ncal (12.1.7+nmu3ubuntu2) ...
+Setting up ncal (12.1.7+nmu3ubuntu2) ...
+Processing triggers for man-db (2.10.2-1) ...
+jashwanth_5@Jeshuu:~/os-lab-1$ date
+Mon Dec 28 18:06:58 IST 2026
+jashwanth_5@Jeshuu:~/os-lab-1$ cal
+   December 2026
+Su Mo Tu We Th Fr Sa
+       1  2  3  4  5
+ 6  7  8  9 10 11 12
+13 14 15 16 17 18 19
+20 21 22 23 24 25 26
+27 28 29 30 31
+
+jashwanth_5@Jeshuu:~/os-lab-1$ who
+jashwanth_5 pts/1        2026-12-28 17:47
+jashwanth_5@Jeshuu:~/os-lab-1$ whoami
+jashwanth_5
+jashwanth_5@Jeshuu:~/os-lab-1$ echo "Hello Linux"
+Hello Linux
+jashwanth_5@Jeshuu:~/os-lab-1$ history
+    1  man ls
+    2  mkdir ~/os-lab-1
+    3  cd ~/os-lab-1
+    4  pwd
+    5  rmdir ~/os-lab-1
+    6  mkdir ~/os-lab-1
+    7  cd ~/os-lab-1
+    8  pwd
+    9  mkdir LinuxLab
+   10  ls
+   11  rmdir LinuxLab
+   12  touch file1.txt
+   13  ls
+   14  cp file1.txt file2.txt
+   15  ls
+   16  mv file2.txt newfile.txt
+   17  ls
+   18  printf '%s\n' 'Ubuntu' 'Hello Linux' 'Bash' 'Linux commands' 'Terminal' 'Operating Systems' 'Lab practice' > file1.txt
+   19  cat file1.txt
+   20  more file1.txt
+   21  head -n 5 file1.txt
+   22  tail -n 5 file1.txt
+   23  date
+   24  cal
+   25  sudo apt update && sudu apt install ncal
+   26  date
+   27  cal
+   28  sudo apt install ncal
+   29  date
+   30  cal
+   31  who
+   32  whoami
+   33  echo "Hello Linux"
+   34  history
+jashwanth_5@Jeshuu:~/os-lab-1$ wc file1.txt
+ 7 11 79 file1.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ sort file1.txt
+Bash
+Hello Linux
+Lab practice
+Linux commands
+Operating Systems
+Terminal
+Ubuntu
+jashwanth_5@Jeshuu:~/os-lab-1$ grep "Linux" file1.txt
+Hello Linux
+Linux commands
+jashwanth_5@Jeshuu:~/os-lab-1$ find -name "file1.txt"
+./file1.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ echo "Hello Linux" > output.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ echo "Welcome to Ubuntu" >> output.txt
+jashwanth_5@Jeshuu:~/os-lab-1$ cat output.txt
+Hello Linux
+Welcome to Ubuntu
+jashwanth_5@Jeshuu:~/os-lab-1$ ls | sort
+file1.txt
+newfile.txt
+output.txt
+jashwanth_5@Jeshuu:~/os-lab-1$
