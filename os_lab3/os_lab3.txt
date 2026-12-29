@@ -1,0 +1,51 @@
+jashwanth_5@Jeshuu:~$ mkdir -p OS_Practicals/practical3
+jashwanth_5@Jeshuu:~$ cd OS_Practicals/practical3
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ pwd
+/home/jashwanth_5/OS_Practicals/practical3
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ python3 --version
+Python 3.10.12
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ gcc --version
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ nano process_info.py
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ python3 process_info.py
+Process ID: 1279
+Parent Process ID: 1253
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ nano fork_demo.py
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ python3 fork_demo.py
+Parent Process
+Parent PID: 1283
+Child PID: 1284
+Child Process
+Child PID: 1284
+Parent PID: 1283
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ nano wait_demo.py
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ python3 wait_demo.py
+Parent Process Waiting
+Child Process Started
+Child PID: 1295
+Child Process Finished
+Parent Process Resumed
+Parent Process PID: 1294
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ ^C
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ nano exec_demo.py
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ python3 exec_demo.py
+Before exec()
+New program executed using exec()
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ echo -e "Welcome to Operating Systems Lab\nLearning File System Calls\nPython Practical Session 3" > source.txt
+cat source.txt
+Welcome to Operating Systems Lab
+Learning File System Calls
+Python Practical Session 3
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ nano file_copy.py
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ python3 file_copy.py
+File copied successfully
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ cat destination.txt
+Welcome to Operating Systems Lab
+Learning File System Calls
+Python Practical Session 3
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$ diff source.txt destination.txt
+jashwanth_5@Jeshuu:~/OS_Practicals/practical3$
