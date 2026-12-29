@@ -1,0 +1,410 @@
+jashwanth_5@Jeshuu:~$ mkdir ~/os-lab-2
+
+jashwanth_5@Jeshuu:~$ cd ~
+
+jashwanth_5@Jeshuu:~$ mkdir -p OS_Practicals/practical2
+
+jashwanth_5@Jeshuu:~$ cd OS_Practicals/practical2
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ echo "Welcome to Operating Systems Lab" > file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ cat file1.txt
+
+Welcome to Operating Systems Lab
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rw-r--r-- 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod 644 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rw-r--r-- 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod u+x file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rwxr--r-- 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod g+w file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rwxrw-r-- 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod o-r file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rwxrw---- 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod 777 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rwxrwxrwx 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod 755 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rwxr-xr-x 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod 644 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rw-r--r-- 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod 600 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rw------- 1 jashwanth_5 jashwanth_5 33 Dec 28 19:22 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod 200 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ cat file1.txt
+
+cat: file1.txt: Permission denied
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod u+r file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ cat file1.txt
+
+Welcome to Operating Systems Lab
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod 444 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ echo "New Line" >> file1.txt
+
+-bash: file1.txt: Permission denied
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod u+w file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ echo "New Line" >> file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ cat file1.txt
+
+Welcome to Operating Systems Lab
+New Line
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ echo -e '#!/bin/bash\necho "Welcome to OS Lab"' > hello.sh
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod u+x hello.sh
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ./hello.sh
+
+Welcome to OS Lab
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ whoami
+
+jashwanth_5
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ id
+
+uid=1000(jashwanth_5) gid=1000(jashwanth_5) groups=1000(jashwanth_5),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev)
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rw-r--r-- 1 jashwanth_5 jashwanth_5 42 Dec 28 19:31 file1.txt
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ sudo chown root:root file1.txt
+
+[sudo] password for jashwanth_5:
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rw-r--r-- 1 root root 42 Dec 28 19:31 file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ sudo chown "$USER:$(id -gn)" file1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -l file1.txt
+
+-rw-r--r-- 1 jashwanth_5 jashwanth_5 42 Dec 28 19:31 file1.txt
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ original_umask=$(umask)
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ umask 022
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ touch sample1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ mkdir Folder1
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -ld sample1.txt Folder1
+
+drwxr-xr-x 2 jashwanth_5 jashwanth_5 4096 Dec 28 19:39 Folder1
+-rw-r--r-- 1 jashwanth_5 jashwanth_5 0 Dec 28 19:39 sample1.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ umask 077
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ touch sample2.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ mkdir Folder2
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls -ld sample2.txt Folder2
+
+drwx------ 2 jashwanth_5 jashwanth_5 4096 Dec 28 19:40 Folder2
+-rw------- 1 jashwanth_5 jashwanth_5 0 Dec 28 19:39 sample2.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ umask "$original_umask"
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ps
+
+    PID TTY          TIME CMD
+    406 pts/2    00:00:00 bash
+    626 pts/2    00:00:00 ps
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ps -e
+
+    PID TTY          TIME CMD
+      1 ?        00:00:00 systemd
+      2 hvc0     00:00:00 init-systemd(Ub)
+      3 hvc0     00:00:00 init-watcher
+      7 hvc0     00:00:00 init
+     61 ?        00:00:00 systemd-journal
+     86 ?        00:00:00 systemd-udevd
+    101 ?        00:00:00 systemd-resolve
+    102 ?        00:00:00 systemd-timesyn
+    180 ?        00:00:00 cron
+    182 ?        00:00:00 dbus-daemon
+    187 ?        00:00:00 networkd-dispat
+    188 ?        00:00:00 rsyslogd
+    192 ?        00:00:00 systemd-logind
+    216 tty1     00:00:00 agetty
+    229 ?        00:00:00 unattended-upgr
+    309 pts/1    00:00:00 login
+    353 ?        00:00:00 systemd
+    354 ?        00:00:00 (sd-pam)
+    372 pts/1    00:00:00 bash
+    404 ?        00:00:00 SessionLeader
+    405 ?        00:00:00 Relay(406)
+    406 pts/2    00:00:00 bash
+    630 pts/2    00:00:00 ps
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ps -ef
+
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 19:21 ?        00:00:00 /sbin/init
+root           2       1  0 19:21 hvc0     00:00:00 /init
+root           3       2  0 19:21 hvc0     00:00:00 init-watcher
+root           7       2  0 19:21 hvc0     00:00:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          61       1  0 19:21 ?        00:00:00 /lib/systemd/systemd-journald
+root          86       1  0 19:21 ?        00:00:00 /lib/systemd/systemd-udevd
+systemd+     101       1  0 19:21 ?        00:00:00 /lib/systemd/systemd-resolved
+systemd+     102       1  0 19:21 ?        00:00:00 /lib/systemd/systemd-timesyncd
+root         180       1  0 19:21 ?        00:00:00 /usr/sbin/cron -f -P
+message+     182       1  0 19:21 ?        00:00:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         187       1  0 19:21 ?        00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+syslog       188       1  0 19:21 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+root         192       1  0 19:21 ?        00:00:00 /lib/systemd/systemd-logind
+root         216       1  0 19:21 tty1     00:00:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
+root         229       1  0 19:21 ?        00:00:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         309       1  0 19:21 pts/1    00:00:00 /bin/login -f
+jashwant+    353       1  0 19:21 ?        00:00:00 /lib/systemd/systemd --user
+jashwant+    354     353  0 19:21 ?        00:00:00 (sd-pam)
+jashwant+    372     309  0 19:21 pts/1    00:00:00 -bash
+root         404       2  0 19:21 ?        00:00:00 /init
+root         405     404  0 19:21 ?        00:00:00 /init
+jashwant+    406     405  0 19:21 pts/2    00:00:00 -bash
+root         633      86  0 19:42 ?        00:00:00 /lib/systemd/systemd-udevd
+root         634      86  0 19:42 ?        00:00:00 /lib/systemd/systemd-udevd
+jashwant+    635     406  0 19:42 pts/2    00:00:00 ps -ef
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ps aux
+
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 165820 11504 ?        Ss   19:21   0:00 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  19:21   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   19:21   0:00 init-watcher
+root           7  0.0  0.0   3836  2432 hvc0     S+   19:21   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          61  0.0  0.1  47812 14928 ?        S<s  19:21   0:00 /lib/systemd/systemd-journald
+root          86  0.0  0.0  22508  6024 ?        Ss   19:21   0:00 /lib/systemd/systemd-udevd
+systemd+     101  0.0  0.1  26212 14428 ?        Ss   19:21   0:00 /lib/systemd/systemd-resolved
+systemd+     102  0.0  0.1  89372  7616 ?        Ssl  19:21   0:00 /lib/systemd/systemd-timesyncd
+root         180  0.0  0.0   4316  2868 ?        Ss   19:21   0:00 /usr/sbin/cron -f -P
+message+     182  0.0  0.0   8596  4920 ?        Ss   19:21   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         187  0.0  0.2  30192 19624 ?        Ss   19:21   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+syslog       188  0.0  0.0 222412  5964 ?        Ssl  19:21   0:00 /usr/sbin/rsyslogd -n -iNONE
+root         192  0.0  0.1  15340  7812 ?        Ss   19:21   0:00 /lib/systemd/systemd-logind
+root         216  0.0  0.0   3204  2280 tty1     Ss+  19:21   0:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
+root         229  0.0  0.2 107180 22100 ?        Ssl  19:21   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         309  0.0  0.0   7544  5160 pts/1    Ss   19:21   0:00 /bin/login -f
+jashwant+    353  0.0  0.1  17068  9700 ?        Ss   19:21   0:00 /lib/systemd/systemd --user
+jashwant+    354  0.0  0.0 103336  5076 ?        S    19:21   0:00 (sd-pam)
+jashwant+    372  0.0  0.0   6112  5260 pts/1    S+   19:21   0:00 -bash
+root         404  0.0  0.0   3824  1496 ?        Ss   19:21   0:00 /init
+root         405  0.0  0.0   3892  1564 ?        D    19:21   0:00 /init
+jashwant+    406  0.0  0.0   6212  5260 pts/2    Ss   19:21   0:00 -bash
+jashwant+    642  0.0  0.0   7492  3348 pts/2    R+   19:43   0:00 ps aux
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ top
+
+top - 19:45:02 up 23 min, 1 user, load average: 0.01, 0.03, 0.00
+Tasks: 23 total, 1 running, 22 sleeping, 0 stopped, 0 zombie
+%Cpu(s): 0.0 us, 0.0 sy, 0.0 ni, 100.0 id, 0.0 wa, 0.0 hi, 0.0 si, 0.0 st
+MiB Mem : 7554.8 total, 6984.0 free, 386.0 used, 184.8 buff/cache
+MiB Swap: 2048.0 total, 2048.0 free, 0.0 used. 7022.6 avail Mem
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    1 root      20   0  165820  11504   8576 S   0.0   0.1   0:00.84 systemd
+    2 root      20   0    3820   2520   2392 S   0.0   0.0   0:00.01 init-systemd(Ub
+    3 root      20   0    3680   2220   2120 S   0.0   0.0   0:00.00 init-watcher
+    7 root      20   0    3836   2432   2316 S   0.0   0.0   0:00.00 init
+   61 root      19  -1   47812  14932  13932 S   0.0   0.2   0:00.26 systemd-journal
+   86 root      20   0   22508   6024   4812 S   0.0   0.1   0:00.51 systemd-udevd
+  101 systemd+  20   0   26212  14428   9392 S   0.0   0.2   0:00.15 systemd-resolve
+  102 systemd+  20   0   89372   7616   6700 S   0.0   0.1   0:00.16 systemd-timesyn
+  180 root      20   0    4316   2868   2612 S   0.0   0.0   0:00.01 cron
+  182 message+  20   0    8596   4920   4260 S   0.0   0.1   0:00.09 dbus-daemon
+  187 root      20   0   30192  19624  10592 S   0.0   0.3   0:00.17 networkd-dispat
+  188 syslog    20   0  222412   5964   4620 S   0.0   0.1   0:00.05 rsyslogd
+  192 root      20   0   15340   7812   6840 S   0.0   0.1   0:00.10 systemd-logind
+  216 root      20   0    3204   2280   2144 S   0.0   0.0   0:00.00 agetty
+  229 root      20   0  107180  22100  13840 S   0.0   0.3   0:00.11 unattended-upgr
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ sleep 300 &
+
+[1] 886
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ echo $!
+
+886
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ps
+
+    PID TTY          TIME CMD
+    406 pts/2    00:00:00 bash
+    886 pts/2    00:00:00 sleep
+    889 pts/2    00:00:00 ps
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ kill <PID>
+
+-bash: syntax error near unexpected token `newline'
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ kill PID
+
+-bash: kill: PID: arguments must be process or job IDs
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ kill 886
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ kill 8678
+
+-bash: kill: (8678) - No such process
+
+[1]+  Terminated              sleep 300
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ps
+
+    PID TTY          TIME CMD
+    406 pts/2    00:00:00 bash
+    896 pts/2    00:00:00 ps
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ sleep 300
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ sleep 300
+
+^Z
+[1]+  Stopped                 sleep 300
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ jobs
+
+[1]+  Stopped                 sleep 300
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ bg %1
+
+[1]+ sleep 300 &
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ jobs
+
+[1]+  Running                 sleep 300 &
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ fg %1
+
+sleep 300
+
+^Z
+[1]+  Stopped                 sleep 300
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ fg %1
+
+sleep 300
+
+^C
+
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ mkdir -p source
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ mkdir -p Source
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ touch Source/file1.txt Source/file2.txt Source/file3.txt Source/file4.csv
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls Source
+
+file1.txt  file2.txt  file3.txt  file4.csv
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls source
+
+file1.txt  file2.txt  file3.txt  file4.csv
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ cat > file_management.sh
+
+#!/bin/bash
+
+source="Source"
+backup="Backup"
+count=0
+
+if [ ! -d "$backup" ]
+then
+    mkdir "$backup"
+    echo "Backup directory created"
+fi
+
+for file in "$source"/*.txt
+do
+    if [ -f "$file" ]
+    then
+        if cp "$file" "$backup/"
+        then
+            echo "Copied: $file"
+            count=$((count+1))
+        fi
+    fi
+done
+
+echo "Total files copied: $count"
+EOF
+
+^C
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ chmod +x file_management.sh
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ./file_management.sh
+
+Backup directory created
+Copied: Source/file1.txt
+Copied: Source/file2.txt
+Copied: Source/file3.txt
+Total files copied: 3
+./file_management.sh: line 25: EOF: command not found
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$ ls Backup
+
+file1.txt  file2.txt  file3.txt
+
+jashwanth_5@Jeshuu:~/OS_Practicals/practical2$
